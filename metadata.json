@@ -1,0 +1,8 @@
+{
+  "name": "LeadFlow AI",
+  "description": "Enterprise-grade B2B lead generation and email outreach platform with CSV/Excel import, multi-step sequence automation, and advanced analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
